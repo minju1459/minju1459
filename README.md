@@ -20,4 +20,3 @@
 - [Instagram Re-design](https://github.com/CDS-Mobile1/CDS-Instagram-Android) | Android Developer <sub><sup>2023.7 ~ 2023.5</sup></sub>
 - [JAMO](https://github.com/minju1459/Probono_JaMo) | Plan, Design, Android Developer | 정보기획통신평가원장상 수상 | <sub><sup>2022.4 ~ 2022.12</sup></sub>
 - [AUTO](https://github.com/minju1459/Auto_Accountbook) | Plan, Design, Android Developer <sub><sup>2021.9 ~ 2021.12</sup></sub>
-- [Dwingul_Dwingul](https://github.com/minju1459/Dwingul_Dwingul) | Plan, Design, Web Developer | 사이드 웹 프로젝트 모노레포, Claude Code 하네스 구축 |<sub><sup> 2025.? ~ </sup></sub>
